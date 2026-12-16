@@ -1,0 +1,353 @@
+import type { ExerciseDefinition } from '../types/workout';
+
+export const EXERCISES: ExerciseDefinition[] = [
+  {
+    id: 'ex01',
+    number: 1,
+    name: 'Rotaciones de Cabeza',
+    shortName: 'Rotaciones de cabeza',
+    category: 'stretch',
+    pattern: 'head_rotation',
+    muscles: 'Cervicales y trapecio',
+    whereYouFeelIt: 'Alrededor del cuello y parte superior de la espalda',
+    equipment: 'Ninguno',
+    pdfPrescription: '3 series de 3 · Diario',
+    steps: [
+      'Siéntate o ponte de pie con el peso distribuido de forma pareja.',
+      'Lleva suavemente la barbilla al pecho.',
+      'Gira la cabeza a la derecha hasta que tu oreja quede sobre el hombro. Mantén 5 seg.',
+      'Regresa al centro y gira a la izquierda. Mantén 5 seg.',
+      'Haz círculos lentos de la cabeza en sentido horario 3 veces.',
+      'Repite en sentido antihorario 3 veces.',
+    ],
+    tip: 'No subas los hombros durante el ejercicio.',
+    images: {
+      a: '/images/exercises/ex01_head_rotation_a.webp',
+      b: '/images/exercises/ex01_head_rotation_b.webp',
+    },
+    audio: {
+      intro: 'ex01_intro',
+      tip: 'ex01_tip',
+    },
+  },
+  {
+    id: 'ex02',
+    number: 2,
+    name: 'Extensión de Espalda en Cuatro Apoyos',
+    shortName: 'Extensión en cuatro apoyos',
+    category: 'stretch',
+    pattern: 'dual_phase',
+    muscles: 'Cuadrado lumbar y erectores espinales',
+    whereYouFeelIt: 'Zona lumbar y abdominales',
+    equipment: 'Ninguno',
+    pdfPrescription: '10 repeticiones · Diario',
+    steps: [
+      'Colócate en cuatro apoyos (manos debajo de hombros).',
+      'Avanza el peso hacia adelante, redondea los hombros y deja que la espalda baja caiga. Mantén 5 seg.',
+      'Luego lleva la cadera hacia los talones, brazos extendidos. Mantén 5 seg.',
+    ],
+    tip: 'Mira hacia el suelo para mantener el cuello alineado.',
+    images: {
+      a: '/images/exercises/ex02_quadruped_a.webp',
+      b: '/images/exercises/ex02_quadruped_b.webp',
+    },
+    audio: {
+      intro: 'ex02_intro',
+      tip: 'ex02_tip',
+      phaseA: 'ex02_phase_a',
+      phaseB: 'ex02_phase_b',
+    },
+    phases: {
+      a: {
+        label: 'Peso hacia adelante',
+        instruction: 'Avanza el peso hacia adelante, redondea hombros y deja caer suavemente la zona lumbar.',
+        imageFrame: 'a',
+        audioCue: 'ex02_phase_a',
+      },
+      b: {
+        label: 'Cadera a los talones',
+        instruction: 'Lleva la cadera hacia los talones manteniendo los brazos bien extendidos al frente.',
+        imageFrame: 'b',
+        audioCue: 'ex02_phase_b',
+      },
+    },
+  },
+  {
+    id: 'ex03',
+    number: 3,
+    name: 'Estiramiento de Rotación Sentado',
+    shortName: 'Rotación sentado',
+    category: 'stretch',
+    pattern: 'bilateral_hold',
+    muscles: 'Piriforme, oblicuos internos y externos',
+    whereYouFeelIt: 'Glúteos y costados',
+    equipment: 'Ninguno',
+    pdfPrescription: '10 cada lado (30 seg) · Diario',
+    steps: [
+      'Siéntate con ambas piernas estiradas.',
+      'Cruza una pierna sobre la otra.',
+      'Gira el tronco hacia la pierna doblada, apoyando la mano detrás para soporte.',
+      'Coloca el brazo opuesto sobre el muslo doblado para aumentar la torsión.',
+      'Mira por encima del hombro y mantén 30 seg.',
+      'Regresa al centro y cambia de lado.',
+    ],
+    tip: 'Mantén la espalda erguida y los isquiones (huesos de la pelvis) apoyados en el suelo.',
+    images: {
+      a: '/images/exercises/ex03_seated_twist.webp',
+    },
+    audio: {
+      intro: 'ex03_intro',
+      tip: 'ex03_tip',
+    },
+  },
+  {
+    id: 'ex04',
+    number: 4,
+    name: 'Estiramiento Lateral Sentado Modificado',
+    shortName: 'Lateral sentado',
+    category: 'stretch',
+    pattern: 'dual_phase',
+    muscles: 'Isquiotibiales, extensores y erectores espinales',
+    whereYouFeelIt: 'Parte posterior de muslos, espalda media e inferior',
+    equipment: 'Ninguno',
+    pdfPrescription: '10 cada lado (5s + 30s) · Diario',
+    steps: [
+      'Siéntate con una pierna extendida de lado y la otra doblada.',
+      'Mantén la espalda recta y flexiona desde la cadera hacia el pie de la pierna extendida.',
+      'Estira las manos hacia los dedos y mantén 5 seg.',
+      'Luego redondea la espalda y acerca la cabeza a la rodilla. Mantén 30 seg.',
+      'Descansa y cambia de lado.',
+    ],
+    tip: 'Mantén la pierna extendida recta mientras bajas la cabeza.',
+    images: {
+      a: '/images/exercises/ex04_lateral_stretch.webp',
+    },
+    audio: {
+      intro: 'ex04_intro',
+      tip: 'ex04_tip',
+      phaseA: 'ex04_phase_a',
+      phaseB: 'ex04_phase_b',
+    },
+    phases: {
+      a: {
+        label: 'Espalda recta al pie',
+        instruction: 'Espalda recta, flexiona desde la cadera y alcanza con las manos hacia los dedos del pie.',
+        imageFrame: 'a',
+        audioCue: 'ex04_phase_a',
+      },
+      b: {
+        label: 'Cabeza hacia la rodilla',
+        instruction: 'Redondea suavemente la espalda y acerca la cabeza a la rodilla manteniendo la pierna recta.',
+        imageFrame: 'a',
+        audioCue: 'ex04_phase_b',
+      },
+    },
+  },
+  {
+    id: 'ex05',
+    number: 5,
+    name: 'Rodilla al Pecho',
+    shortName: 'Rodilla al pecho',
+    category: 'stretch',
+    pattern: 'bilateral_hold',
+    muscles: 'Cuadrado lumbar',
+    whereYouFeelIt: 'Zona lumbar, parte frontal de la cadera e ingle',
+    equipment: 'Ninguno',
+    pdfPrescription: '5 repeticiones (5 seg) · Diario',
+    steps: [
+      'Acuéstate boca arriba.',
+      'Lleva una rodilla al pecho, sujetando con las manos.',
+      'Aprieta los abdominales y pega la espalda al suelo. Mantén 5 seg.',
+    ],
+    tip: 'No dejes que la pelvis caiga.',
+    images: {
+      a: '/images/exercises/ex05_knee_to_chest.webp',
+    },
+    audio: {
+      intro: 'ex05_intro',
+      tip: 'ex05_tip',
+    },
+  },
+  {
+    id: 'ex06',
+    number: 6,
+    name: 'Bird Dog (Brazo y Pierna Alternados)',
+    shortName: 'Bird Dog',
+    category: 'strength',
+    pattern: 'bilateral_hold',
+    muscles: 'Extensores de la espalda, erectores y glúteos',
+    whereYouFeelIt: 'Zona lumbar y glúteos',
+    equipment: 'Ninguno',
+    pdfPrescription: '5 repeticiones (15 seg) · Diario',
+    steps: [
+      'Colócate en cuatro apoyos.',
+      'Activa el abdomen y estira un brazo al frente.',
+      'Cuando estés equilibrado, extiende la pierna contraria.',
+      'Mantén 15 seg., luego regresa.',
+    ],
+    tip: 'Mantén el abdomen contraído y la espalda recta.',
+    images: {
+      a: '/images/exercises/ex06_bird_dog.webp',
+    },
+    audio: {
+      intro: 'ex06_intro',
+      tip: 'ex06_tip',
+    },
+  },
+  {
+    id: 'ex07',
+    number: 7,
+    name: 'Plancha',
+    shortName: 'Plancha',
+    category: 'strength',
+    pattern: 'single_hold',
+    muscles: 'Erectores espinales, cuadrado lumbar y abdominales',
+    whereYouFeelIt: 'Zona media y baja de la espalda, abdomen y glúteos',
+    equipment: 'Ninguno',
+    pdfPrescription: '5 repeticiones (30 seg) · Diario',
+    steps: [
+      'Acuéstate boca abajo con los antebrazos apoyados.',
+      'Activa el abdomen y eleva la cadera.',
+      'Activa los glúteos y despega las rodillas del suelo.',
+      'Mantén el cuerpo recto 30 seg.',
+    ],
+    tip: 'No dejes que la pelvis caiga.',
+    images: {
+      a: '/images/exercises/ex07_plank.webp',
+    },
+    audio: {
+      intro: 'ex07_intro',
+      tip: 'ex07_tip',
+    },
+  },
+  {
+    id: 'ex08',
+    number: 8,
+    name: 'Plancha Lateral Modificada',
+    shortName: 'Plancha lateral',
+    category: 'strength',
+    pattern: 'bilateral_hold',
+    muscles: 'Cuadrado lumbar, oblicuos internos y externos',
+    whereYouFeelIt: 'Zona baja de la espalda, cintura y abdomen',
+    equipment: 'Ninguno',
+    pdfPrescription: '5 repeticiones (15 seg c/lado) · Diario',
+    steps: [
+      'Acuéstate de lado con pierna inferior doblada y superior recta.',
+      'Apoya el codo bajo el hombro.',
+      'Activa abdomen y eleva la cadera.',
+      'Si puedes, estira la pierna inferior también.',
+      'Mantén 15 seg. y cambia de lado.',
+    ],
+    tip: 'Mantén el cuello alineado y el codo bajo el hombro.',
+    images: {
+      a: '/images/exercises/ex08_side_plank.webp',
+    },
+    audio: {
+      intro: 'ex08_intro',
+      tip: 'ex08_tip',
+    },
+  },
+  {
+    id: 'ex09',
+    number: 9,
+    name: 'Puente de Cadera',
+    shortName: 'Puente de cadera',
+    category: 'strength',
+    pattern: 'single_hold',
+    muscles: 'Extensores lumbares, erectores, glúteos e isquiotibiales',
+    whereYouFeelIt: 'Zona baja de la espalda, glúteos, parte posterior del muslo',
+    equipment: 'Ninguno',
+    pdfPrescription: '5 repeticiones (15 seg) · Diario',
+    steps: [
+      'Acuéstate boca arriba con rodillas dobladas.',
+      'Activa abdominales y glúteos y eleva la pelvis hasta alinear hombros-caderas-rodillas.',
+      'Mantén 15 seg. y baja despacio.',
+    ],
+    tip: 'Apoya el peso en los omóplatos, no en el cuello.',
+    images: {
+      a: '/images/exercises/ex09_glute_bridge.svg',
+    },
+    audio: {
+      intro: 'ex09_intro',
+      tip: 'ex09_tip',
+    },
+  },
+  {
+    id: 'ex10',
+    number: 10,
+    name: 'Contracción Abdominal',
+    shortName: 'Contracción abdominal',
+    category: 'strength',
+    pattern: 'single_hold',
+    muscles: 'Abdominales',
+    whereYouFeelIt: 'Zona abdominal',
+    equipment: 'Ninguno',
+    pdfPrescription: '5 repeticiones (15 seg) · Diario',
+    steps: [
+      'Acuéstate boca arriba con rodillas dobladas.',
+      'Activa abdominales llevando el ombligo hacia el suelo.',
+      'Mantén 15 seg.',
+    ],
+    tip: 'Aplana la zona lumbar contra el suelo.',
+    images: {
+      a: '/images/exercises/ex10_ab_contraction.svg',
+    },
+    audio: {
+      intro: 'ex10_intro',
+      tip: 'ex10_tip',
+    },
+  },
+  {
+    id: 'ex11',
+    number: 11,
+    name: 'Abdominal Crunch',
+    shortName: 'Abdominal crunch',
+    category: 'strength',
+    pattern: 'dual_phase',
+    muscles: 'Abdominales',
+    whereYouFeelIt: 'Zona abdominal',
+    equipment: 'Ninguno',
+    pdfPrescription: '2 series de 10 (2 seg arriba) · Diario',
+    steps: [
+      'Acuéstate boca arriba, rodillas dobladas, manos detrás de la cabeza.',
+      'Activa abdominales y eleva cabeza y omóplatos.',
+      'Mantén 2 seg. y baja despacio.',
+    ],
+    tip: 'Relaja el cuello y no tires de la cabeza.',
+    images: {
+      a: '/images/exercises/ex11_crunch.webp',
+    },
+    audio: {
+      intro: 'ex11_intro',
+      tip: 'ex11_tip',
+      phaseA: 'ex11_phase_a',
+      phaseB: 'ex11_phase_b',
+    },
+    phases: {
+      a: {
+        label: 'Arriba y sostén',
+        instruction: 'Activa el abdomen, eleva cabeza y omóplatos y mantén arriba.',
+        imageFrame: 'a',
+        audioCue: 'ex11_phase_a',
+      },
+      b: {
+        label: 'Baja despacio',
+        instruction: 'Desciende con control relajando el cuello sin tirar de la cabeza.',
+        imageFrame: 'a',
+        audioCue: 'ex11_phase_b',
+      },
+    },
+  },
+];
+
+export const EXERCISE_MAP: Record<string, ExerciseDefinition> = Object.fromEntries(
+  EXERCISES.map((ex) => [ex.id, ex])
+);
+
+export const ALL_EXERCISE_IDS = EXERCISES.map((ex) => ex.id);
+export const STRETCH_EXERCISE_IDS = EXERCISES.filter((ex) => ex.category === 'stretch').map(
+  (ex) => ex.id
+);
+export const STRENGTH_EXERCISE_IDS = EXERCISES.filter((ex) => ex.category === 'strength').map(
+  (ex) => ex.id
+);

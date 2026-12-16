@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --surface-canvas: #f4fbfa;
+    --surface-card: #ffffff;
+    --accent-mint: #14b8a6;
+    --accent-mint-deep: #0f766e;
+  }
+
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background: radial-gradient(circle at 50% 0%, #ffffff 0%, #eef9f7 60%, #e5f5f3 100%);
+    min-height: 100dvh;
+    color: #1e293b;
+  }
+}
+
+.tabular-nums-strict {
+  font-variant-numeric: tabular-nums;
+}
+
+.wiifit-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(20, 184, 166, 0.14);
+  box-shadow: 0 12px 36px -14px rgba(15, 118, 110, 0.12), 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+@keyframes softPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 1;
+  }
+}
+
+.animate-soft-pulse {
+  animation: softPulse 3s ease-in-out infinite;
+}

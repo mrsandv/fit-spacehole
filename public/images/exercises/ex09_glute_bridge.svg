@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" fill="none">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="44%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f3f8f9"/>
+      <stop offset="100%" stop-color="#e5eff1"/>
+    </radialGradient>
+    <linearGradient id="matGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bfeae5"/>
+      <stop offset="100%" stop-color="#9ad8d1"/>
+    </linearGradient>
+    <linearGradient id="porcelain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e7edf2"/>
+      <stop offset="100%" stop-color="#cfd9e2"/>
+    </linearGradient>
+    <linearGradient id="tankGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b9f0ea"/>
+      <stop offset="100%" stop-color="#87d8d0"/>
+    </linearGradient>
+    <linearGradient id="leggingGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a2aebc"/>
+      <stop offset="100%" stop-color="#7c8a99"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#5c7d82" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="720" fill="url(#studioBg)"/>
+
+  <!-- Mat -->
+  <path d="M125 538 L790 500 L862 554 L182 598 Z" fill="url(#matGrad)" filter="url(#softShadow)"/>
+  <path d="M182 598 L862 554 L862 564 L182 608 Z" fill="#7fc4bc"/>
+
+  <!-- Subtle mat shadow beneath body -->
+  <ellipse cx="495" cy="542" rx="225" ry="18" fill="#5e9691" fill-opacity="0.16"/>
+
+  <!-- Alignment guide line (shoulders -> hips -> knees) -->
+  <line x1="290" y1="496" x2="624" y2="334" stroke="#14b8a6" stroke-opacity="0.38" stroke-width="3" stroke-dasharray="8 8"/>
+
+  <!-- Glute Bridge figure (supine, pelvis elevated, straight line shoulders-hips-knees) -->
+  <g filter="url(#softShadow)">
+    <!-- Ponytail -->
+    <path d="M210 486 C188 478 175 492 174 509 C185 509 200 505 214 496 Z" fill="url(#porcelain)"/>
+    <!-- Head resting flat -->
+    <ellipse cx="242" cy="492" rx="33" ry="27" fill="url(#porcelain)"/>
+    <!-- Neck / upper shoulder on mat -->
+    <path d="M266 502 L308 498 L314 522 L270 520 Z" fill="url(#porcelain)"/>
+
+    <!-- Far leg (behind) -->
+    <path d="M510 385 L605 338 C620 331 636 340 640 356 L666 508 L636 512 L610 378 L520 422 Z" fill="#6f7d8c"/>
+    <path d="M636 512 L688 508 C696 508 698 520 688 522 L636 524 Z" fill="#d9e2ea"/>
+
+    <!-- Torso in mint tank top (elevated diagonal) -->
+    <path d="M294 494 L468 408 C482 401 495 412 492 430 L482 464 L322 528 C302 533 286 514 294 494 Z" fill="url(#tankGrad)"/>
+
+    <!-- Pelvis + Near thigh & calf in slate leggings -->
+    <path d="M460 409 L524 378 C542 370 564 360 618 334 C636 326 654 338 656 358 L674 514 L636 518 L616 382 L532 432 C505 448 480 458 468 456 Z" fill="url(#leggingGrad)"/>
+    <!-- Near foot flat on mat -->
+    <path d="M634 516 L698 514 C710 514 714 528 700 530 L634 532 Z" fill="url(#porcelain)"/>
+
+    <!-- Arm resting flat along mat -->
+    <path d="M312 518 L496 526 C508 526 514 538 500 541 L312 538 C298 538 296 518 312 518 Z" fill="url(#porcelain)"/>
+  </g>
+
+  <!-- Subtle upward pelvis cue arrow -->
+  <g stroke="#0d9488" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+    <line x1="504" y1="342" x2="504" y2="296"/>
+    <polyline points="492,308 504,296 516,308"/>
+  </g>
+</svg>
